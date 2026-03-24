@@ -1,0 +1,5 @@
+{
+  "name": "Bulawayo Polytechnic Student Portal",
+  "description": "An official student portal for Bulawayo Polytechnic featuring announcements, complaints management, timetables, and document access.",
+  "requestFramePermissions": []
+}

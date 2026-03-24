@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+
+  --color-poly-red: #D32F2F;
+  --color-poly-gold: #FFD700;
+  --color-poly-black: #1A1A1A;
+  --color-poly-bg: #F5F5F5;
+}
+
+@layer base {
+  body {
+    @apply bg-poly-bg text-poly-black font-sans;
+  }
+}
+
+.poly-gradient {
+  background: linear-gradient(135deg, #D32F2F 0%, #B71C1C 100%);
+}
+
+.poly-card {
+  @apply bg-white rounded-xl shadow-sm border-t-4 border-poly-red transition-all duration-300 hover:shadow-md;
+}
+
+.poly-button {
+  @apply bg-poly-red text-white font-semibold py-2 px-4 rounded-lg transition-all duration-200 hover:bg-poly-red/90 active:scale-95 flex items-center justify-center gap-2;
+}
+
+.poly-button-gold {
+  @apply bg-poly-gold text-poly-black font-semibold py-2 px-4 rounded-lg transition-all duration-200 hover:bg-poly-gold/90 active:scale-95 flex items-center justify-center gap-2;
+}
+
+.poly-input {
+  @apply w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-poly-red/50 focus:border-poly-red transition-all;
+}
